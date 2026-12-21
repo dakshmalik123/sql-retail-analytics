@@ -63,9 +63,9 @@ python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(
 ```
 
 ## Charts
-- ![Monthly Gross Revenue](docs/monthly_revenue.png)
-- ![Top 10 Categories by Item Revenue](docs/top_categories.png)
-- ![Average Delivery Time by State](docs/delivery_sla_by_state.png)
+![Monthly Gross Revenue](docs/monthly_revenue.png)
+![Top 10 Categories by Item Revenue](docs/top_categories.png)
+![Average Delivery Time by State](docs/delivery_sla_by_state.png)
 
 ## Data Notes
 - Raw Olist CSVs and local DuckDB files (`olist_charts.duckdb`, `olist.duckdb`, `retail.duckdb`) are excluded from Git.
