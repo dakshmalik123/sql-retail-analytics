@@ -88,12 +88,12 @@ python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(
 
 *Key insight:* Most customers are one-time buyers; high-value recent one-timers (`5,438` customers, avg spend `362.87`) are the best retention opportunity.
 
+![RFM Segments](assets/rfm_segments.png)
+*Customer counts by RFM segment; recent high-value one-time buyers are the clearest retention target.*
+
 ### 3. Monthly Repeat Cohorts
 - Early 2017 cohorts had the highest repeat rates (peaking at **7.31%** in Jan 2017 and **5.38%** in Jun 2017).
 - Repeat rates taper down in later 2018 cohorts (e.g., **0.56%** in Aug 2018) because newer customers have had less time to place a second order.
-
-![RFM Segments](assets/rfm_segments.png)
-*Customer counts by RFM segment; recent high-value one-time buyers are the clearest retention target.*
 
 ![Monthly Repeat Rate](assets/cohort_repeat_rate.png)
 *Repeat purchase rate by acquisition cohort (excluding months with fewer than 50 new customers).*
