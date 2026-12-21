@@ -98,3 +98,18 @@ python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(
 ![Monthly Repeat Rate](assets/cohort_repeat_rate.png)
 *Repeat purchase rate by acquisition cohort (excluding months with fewer than 50 new customers).*
 
+## How to Run
+
+```bash
+pip install -r requirements.txt
+python advancedsqlcharts.py
+```
+
+## Key Recommendations
+
+- **Target recent high-value one-timers:** Run post-purchase and second-order incentives on `One-Time High Value (Recent)` buyers first, since they already spend heavily and are still fresh.
+- **Protect top-tier seller capacity:** Audit stockouts, fulfillment SLAs, and commission terms for top-quartile sellers driving the bulk of revenue.
+- **Separate cohort maturity from churn:** Before treating later 2018 cohort drops as product decay, normalize repeat rates by observation window so newer cohorts are not judged unfairly against older ones.
+- **Keep audit gates in reporting:** Retain the `>= 50` new-customer cohort filter and incomplete-tail exclusions in dashboard views so small-sample spikes do not skew decisions.
+
+

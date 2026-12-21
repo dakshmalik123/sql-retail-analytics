@@ -50,3 +50,4 @@ fig.savefig(out_dir / "cohort_repeat_rate.png", dpi=200)
 plt.close(fig)
 
 con.close()
+
