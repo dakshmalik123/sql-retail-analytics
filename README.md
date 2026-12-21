@@ -59,7 +59,8 @@ End-to-end SQL analytics project using **DuckDB** on the Olist e-commerce datase
 
 ## How to Run
 ```bash
-python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(q).df(), '\n') for q in open('queries/business_insights.sql').read().split(';') if q.strip()]"```
+python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(q).df(), '\n') for q in open('queries/business_insights.sql').read().split(';') if q.strip()]"
+```
 
 ## Charts
 - ![Monthly Gross Revenue](docs/monthly_revenue.png)
