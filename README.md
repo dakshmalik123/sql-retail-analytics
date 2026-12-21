@@ -70,3 +70,24 @@ python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(
 ## Data Notes
 - Raw Olist CSVs and local DuckDB files (`olist_charts.duckdb`, `olist.duckdb`, `retail.duckdb`) are excluded from Git.
 - Excluded `2018-09` and `2018-10` from the monthly revenue chart because they only had 1 and 4 orders (incomplete tail).
+
+## Advanced SQL Analytics (`queries/advanced_analytics.sql`)
+
+### 1. Seller Performance Tiering (`NTILE` & `PERCENT_RANK`)
+- **Top seller (`4869f7a5dfa277a7dca6462dcf3b52b2`)** generated **226,987.93** in revenue across **1,124** delivered orders (`avg_item_price`: 197.72, `revenue_pct_rank`: `1.000`).
+- Top 15 sellers by revenue all sit in **`revenue_quartile = 1`**, with revenues ranging from **111,126.73** to **226,987.93**.
+
+### 2. Customer RFM Segmentation
+| Segment | Customers | Avg Recency (Days) | Avg Monetary |
+|---|---:|---:|---:|
+| Standard One-Time Buyer | 70,068 | 243.3 | 78.46 |
+| One-Time High Value (Older) | 16,590 | 305.6 | 351.65 |
+| One-Time High Value (Recent) | 5,438 | 63.4 | 362.87 |
+| Repeat - Recent | 1,500 | 117.1 | 263.48 |
+| Repeat - Older | 1,307 | 358.6 | 255.77 |
+
+*Key insight:* Most customers are one-time buyers; high-value recent one-timers (`5,438` customers, avg spend `362.87`) are the best retention opportunity.
+
+### 3. Monthly Repeat Cohorts
+- Early 2017 cohorts had the highest repeat rates (peaking at **7.31%** in Jan 2017 and **5.38%** in Jun 2017).
+- Repeat rates taper down in later 2018 cohorts (e.g., **0.56%** in Aug 2018) because newer customers have had less time to place a second order.
