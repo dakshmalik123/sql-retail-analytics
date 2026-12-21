@@ -61,3 +61,11 @@ End-to-end SQL analytics project using **DuckDB** on the Olist e-commerce datase
 ```bash
 python3 -c "import duckdb; con = duckdb.connect('olist.duckdb'); [print(con.sql(q).df(), '\n') for q in open('queries/business_insights.sql').read().split(';') if q.strip()]"
 
+## Charts
+- ![Monthly Gross Revenue](docs/monthly_revenue.png)
+- ![Top 10 Categories by Item Revenue](docs/top_categories.png)
+- ![Average Delivery Time by State](docs/delivery_sla_by_state.png)
+
+## Data Notes
+- Raw Olist CSVs and local DuckDB files (`olist_charts.duckdb`, `olist.duckdb`, `retail.duckdb`) are excluded from Git.
+- Excluded `2018-09` and `2018-10` from the monthly revenue chart because they only had 1 and 4 orders (incomplete tail).

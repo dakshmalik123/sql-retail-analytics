@@ -1,2 +1,6 @@
 data/
 *.duckdb
+.DS_Store
+
+.venv/
+*.duckdb
