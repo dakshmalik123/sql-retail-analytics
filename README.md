@@ -119,12 +119,12 @@ An interactive 2-page Power BI dashboard built on the cleaned Olist dataset to e
 ### 1. Sales Overview
 Includes KPIs for **Total Revenue (13.59M)** and **Total Orders (99.441K)**, revenue trend by year, payment value by payment type, and a `customer_state` slicer.
 
-![Sales Overview]("C:\Users\daksh\OneDrive\Desktop\Sales overview.png")
+![Sales Overview](![Sales Overview](https://raw.githubusercontent.com/dakshmalik123/sql-retail-analytics/main/Sales%20overview.png))
 
 ### 2. Products & Delivery
 Displays the **Top 10 Product Categories by Revenue**, order status breakdown (Count Distinct of `order_id`), **Total Freight Cost (2.25M)**, and an interactive `order_status` slicer.
 
-![Products & Delivery]("C:\Users\daksh\OneDrive\Desktop\Products & Delivery.png")
+![Products & Delivery](![Products & Delivery](https://raw.githubusercontent.com/dakshmalik123/sql-retail-analytics/main/Products%20%26%20Delivery.png))
 
 ### Downloads
 * [Download Interactive Dashboard (`olist_dashboard.pbix`)](olist_dashboard.pbix) — *Open in Power BI Desktop for live slicers and cross-filtering*
