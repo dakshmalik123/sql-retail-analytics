@@ -112,4 +112,20 @@ python advancedsqlcharts.py
 - **Separate cohort maturity from churn:** Before treating later 2018 cohort drops as product decay, normalize repeat rates by observation window so newer cohorts are not judged unfairly against older ones.
 - **Keep audit gates in reporting:** Retain the `>= 50` new-customer cohort filter and incomplete-tail exclusions in dashboard views so small-sample spikes do not skew decisions.
 
+## 📊 Power BI Dashboard
 
+An interactive 2-page Power BI dashboard built on the cleaned Olist dataset to explore sales trends, payment methods, product categories, and delivery status.
+
+### 1. Sales Overview
+Includes KPIs for **Total Revenue (13.59M)** and **Total Orders (99.441K)**, revenue trend by year, payment value by payment type, and a `customer_state` slicer.
+
+![Sales Overview](Sales%20overview.png)
+
+### 2. Products & Delivery
+Displays the **Top 10 Product Categories by Revenue**, order status breakdown (Count Distinct of `order_id`), **Total Freight Cost (2.25M)**, and an interactive `order_status` slicer.
+
+![Products & Delivery](Products%20%26%20Delivery.png)
+
+### Downloads
+* [Download Interactive Dashboard (`olist_dashboard.pbix`)](olist_dashboard.pbix) — *Open in Power BI Desktop for live slicers and cross-filtering*
+* [View Static Report (`olist_dashboard.pdf`)](olist_dashboard.pdf)
