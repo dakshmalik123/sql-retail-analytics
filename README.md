@@ -129,3 +129,11 @@ Displays the **Top 10 Product Categories by Revenue**, order status breakdown (C
 ### Downloads
 * [Download Interactive Dashboard (`olist_dashboard.pbix`)](olist_dashboard.pbix) — *Open in Power BI Desktop for live slicers and cross-filtering*
 * [View Static Report (`olist_dashboard.pdf`)](olist_dashboard.pdf)
+
+## Excel Analytics Workbook
+- **File:** `olist_excel_analytics.xlsx` (multi-sheet workbook covering `Orders`, `Payments`, `Summary`, and `Sheet6`).
+- **Data Cleaning & Lookups:** Formatted `Orders` as an Excel Table (`Cmd + T`), cleaned `order_status` using `TRIM()`, standardized purchase dates (`short_date_order_purchase`), and mapped `payment_value` and payment types using `XLOOKUP` and `INDEX`/`MATCH`.
+- **Summary & Aggregations:** Built conditional summaries using `SUMIFS` and `COUNTIFS` to reconcile delivered order revenue (`15,169,012.43` total delivered / `15,744,810.66` grand total).
+- **Dashboard (`Sheet6`):** PivotTable anchored at `A1` in Tabular Form (`order_status` and `Years` vs. `Sum of payment_value`), paired with an interactive `order_status` Slicer and PivotChart.
+
+![Excel Dashboard Preview](excel_dashboard.png)
